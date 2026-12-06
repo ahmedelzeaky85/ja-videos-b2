@@ -1,0 +1,128 @@
+{
+ "level": "b2",
+ "day": 16,
+ "count": 15,
+ "format": "mp3 mono 24kHz 64kbps",
+ "lines": [
+  {
+   "line": 1,
+   "file": "day16-line001.mp3",
+   "sentence_id": "ja-b2-day16-s01",
+   "ja": "飛行機が三時間遅れました。",
+   "ar": "الطيارة اتأخرت تلات ساعات",
+   "bytes": 20544
+  },
+  {
+   "line": 2,
+   "file": "day16-line002.mp3",
+   "sentence_id": "ja-b2-day16-s02",
+   "ja": "乗り継ぎに間に合いませんでした。",
+   "ar": "ملحقتش رحلة الترانزيت",
+   "bytes": 20352
+  },
+  {
+   "line": 3,
+   "file": "day16-line003.mp3",
+   "sentence_id": "ja-b2-day16-s03",
+   "ja": "荷物が見つかりません。",
+   "ar": "الشنطة مش موجودة",
+   "bytes": 17472
+  },
+  {
+   "line": 4,
+   "file": "day16-line004.mp3",
+   "sentence_id": "ja-b2-day16-s04",
+   "ja": "予約したホテルの部屋がありませんでした。",
+   "ar": "أوضة الفندق اللي حجزتها مكنتش موجودة",
+   "bytes": 22272
+  },
+  {
+   "line": 5,
+   "file": "day16-line005.mp3",
+   "sentence_id": "ja-b2-day16-s05",
+   "ja": "パスポートをなくしてしまいました。",
+   "ar": "ضعت مني الباسبور",
+   "bytes": 22272
+  },
+  {
+   "line": 6,
+   "file": "day16-line006.mp3",
+   "sentence_id": "ja-b2-day16-s06",
+   "ja": "財布をすられました。",
+   "ar": "اتنشل مني المحفظة",
+   "bytes": 16128
+  },
+  {
+   "line": 7,
+   "file": "day16-line007.mp3",
+   "sentence_id": "ja-b2-day16-s07",
+   "ja": "まず警察に届けました。",
+   "ar": "الأول بلّغت الشرطة",
+   "bytes": 20352
+  },
+  {
+   "line": 8,
+   "file": "day16-line008.mp3",
+   "sentence_id": "ja-b2-day16-s08",
+   "ja": "保険に入っていたので助かりました。",
+   "ar": "كان معايا تأمين فساعدني",
+   "bytes": 21888
+  },
+  {
+   "line": 9,
+   "file": "day16-line009.mp3",
+   "sentence_id": "ja-b2-day16-s09",
+   "ja": "大使館に連絡する必要がありました。",
+   "ar": "كنت محتاج أكلم السفارة",
+   "bytes": 25344
+  },
+  {
+   "line": 10,
+   "file": "day16-line010.mp3",
+   "sentence_id": "ja-b2-day16-s10",
+   "ja": "言葉が通じなくて困りました。",
+   "ar": "اتعبت لأن الكلام مش مفهوم",
+   "bytes": 19392
+  },
+  {
+   "line": 11,
+   "file": "day16-line011.mp3",
+   "sentence_id": "ja-b2-day16-s11",
+   "ja": "近くの人に助けてもらいました。",
+   "ar": "واحد قريب مني ساعدني",
+   "bytes": 22848
+  },
+  {
+   "line": 12,
+   "file": "day16-line012.mp3",
+   "sentence_id": "ja-b2-day16-s12",
+   "ja": "予定は大きく変わりましたが、何とかなりました。",
+   "ar": "الخطة اتغيرت كتير بس الأمور مشيت",
+   "bytes": 27072
+  },
+  {
+   "line": 13,
+   "file": "day16-line013.mp3",
+   "sentence_id": "ja-b2-day16-s13",
+   "ja": "次からは余裕を持って計画します。",
+   "ar": "المرة الجاية هخطط بوقت زيادة",
+   "bytes": 25344
+  },
+  {
+   "line": 14,
+   "file": "day16-line014.mp3",
+   "sentence_id": "ja-b2-day16-s14",
+   "ja": "トラブルも後から思えば思い出です。",
+   "ar": "المشاكل بعدين بتبقى ذكرى",
+   "bytes": 23808
+  },
+  {
+   "line": 15,
+   "file": "day16-line015.mp3",
+   "sentence_id": "ja-b2-day16-s15",
+   "ja": "大事な書類はコピーを持ち歩きます。",
+   "ar": "المستندات المهمة بشيلها نسخة",
+   "bytes": 26112
+  }
+ ]
+}
